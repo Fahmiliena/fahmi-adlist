@@ -19,3 +19,5 @@
 0.0.0.0 redirectthisclick.buzz
 0.0.0.0 pagead2.googlesyndication.com
 0.0.0.0 google-analytics.com
+0.0.0.0 gaugesdirhem.com
+0.0.0.0 ko.gaugesdirhem.com
