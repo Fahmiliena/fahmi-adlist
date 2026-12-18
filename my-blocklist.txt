@@ -21,3 +21,17 @@
 0.0.0.0 google-analytics.com
 0.0.0.0 gaugesdirhem.com
 0.0.0.0 ko.gaugesdirhem.com
+0.0.0.0 hilltopads.com
+0.0.0.0 clickadu.com
+0.0.0.0 clickadu.net
+0.0.0.0 clickaduads.com
+0.0.0.0 adsterraserver.com
+0.0.0.0 adsterratech.com
+0.0.0.0 propellerclick.com
+0.0.0.0 propellerpops.com
+0.0.0.0 propeller-tracking.com
+0.0.0.0 getpopunder.com
+0.0.0.0 intellipopup.com
+0.0.0.0 ff-exchahge.cyou
+0.0.0.0 ff-excharge.cyou
+0.0.0.0 nowchange.cyou
