@@ -25,6 +25,7 @@
 ||pagead2.googlesyndication.com^
 ||google-analytics.com^
 ||gaugesdirhem.com^
+||ko.gaugesdirhem.com^
 ||hilltopads.com^
 ||clickadu.com^
 ||clickadu.net^
