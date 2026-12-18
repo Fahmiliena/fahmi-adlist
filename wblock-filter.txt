@@ -1,6 +1,6 @@
 ! Title: Fahmi Personal Blocklist - wBlock
 ! Description: Verified ad redirector dari Aniwaves + Google ads
-! Version: 9 Dec 2026
+! Version: 18 Dec 2026
 ! Expires: 1 day
 ! Homepage: https://github.com/Fahmiliena/fahmi-adlist
 ||worncalmy.cfd^
@@ -25,3 +25,17 @@
 ||pagead2.googlesyndication.com^
 ||google-analytics.com^
 ||gaugesdirhem.com^
+||hilltopads.com^
+||clickadu.com^
+||clickadu.net^
+||clickaduads.com^
+||adsterraserver.com^
+||adsterratech.com^
+||propellerclick.com^
+||propellerpops.com^
+||propeller-tracking.com^
+||getpopunder.com^
+||intellipopup.com^
+||ff-exchahge.cyou^
+||ff-excharge.cyou^
+||nowchange.cyou^
