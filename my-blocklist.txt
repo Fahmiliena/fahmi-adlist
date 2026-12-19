@@ -35,3 +35,5 @@
 0.0.0.0 ff-exchahge.cyou
 0.0.0.0 ff-excharge.cyou
 0.0.0.0 nowchange.cyou
+0.0.0.0 vares.top
+0.0.0.0 heuchszelkovareships.cfd
